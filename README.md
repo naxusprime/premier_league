@@ -29,5 +29,3 @@ A Python project that analyzes Premier League match data to visualize team perfo
     python analysis.py
     ```
 
-## 📈 Screenshots
-*(You can add screenshots here later by dragging images into VS Code)*
